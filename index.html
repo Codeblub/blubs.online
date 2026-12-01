@@ -9,7 +9,7 @@
 <script>
     document.addEventListener('keydown', function(event) {
   // Check if Alt is held down and the 'q' key is pressed
-  if (event.altKey && event.key.toLowerCase() === 'q') {
+  if (event.ctrlKey && event.key.toLowerCase() === 'q') {
     
     // Prevent default browser actions (if any)
     event.preventDefault();
