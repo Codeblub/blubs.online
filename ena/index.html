@@ -47,6 +47,97 @@
     <a href="google-dino.html"><button>Google dino</button></a>
     <a href="granny.html"><button>Granny</button></a>
     <a href="granny-2.html"><button>Granny 2</button></a>
+    <style>
+  .menu-container {
+    width: 220px;
+    font-family: sans-serif;
+  }
+
+  /* Main FNAF Button */
+  .main-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #8a0303;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .main-btn:hover {
+    background-color: #2b2b2b;
+  }
+
+  /* Hidden container for the 4 game buttons */
+  .game-list {
+    display: none; /* Hidden by default */
+    flex-direction: column;
+    background-color: #111111;
+    border: 1px solid #333;
+    border-top: none;
+  }
+
+  /* Individual Game Buttons */
+  .game-btn {
+    padding: 10px 15px;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #222;
+    color: #cccccc;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  .game-btn:hover {
+    background-color: #8a0303;
+    color: #ffffff;
+  }
+</style>
+
+<div class="menu-container">
+  <!-- Main Button -->
+  <button id="fnafBtn" class="main-btn">
+    <span>FNAF</span>
+    <span id="arrow">▼</span>
+  </button>
+
+  <!-- Dropdown List of 4 Games -->
+  <div id="fnafGames" class="game-list">
+  <a href="fnaf.html">  <button class="game-btn" >FNAF 1</button></a>
+  <a href="fnaf.html">  <button class="game-btn" >FNAF 2</button></a>
+  <a href="fnaf.html">  <button class="game-btn" >FNAF 3</button></a>
+  <a href="fnaf.html">  <button class="game-btn" >FNAF 4</button></a>
+  </div>
+</div>
+
+<script>
+  const fnafBtn = document.getElementById('fnafBtn');
+  const fnafGames = document.getElementById('fnafGames');
+  const arrow = document.getElementById('arrow');
+
+  // Toggle the menu open and closed
+  fnafBtn.addEventListener('click', () => {
+    if (fnafGames.style.display === 'flex') {
+      fnafGames.style.display = 'none';
+      arrow.textContent = '▼';
+    } else {
+      fnafGames.style.display = 'flex';
+      arrow.textContent = '▲';
+    }
+  });
+
+  // Replace this function with whatever you want the buttons to do (e.g., load a URL)
+  function openGame(gameName) {
+    alert('Launching ' + gameName + '!');
+    // Example to redirect to a page: window.location.href = 'fnaf1.html';
+  }
+</script>
+
 </center>
     </body>
 </html>
