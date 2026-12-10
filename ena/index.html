@@ -155,5 +155,80 @@
 </script>
 
         </center>
+
+        <style>
+  .menu-container1 {
+    width: 220px;
+    font-family: sans-serif;
+  }
+
+  .main-btn1 {
+    width: 100%;
+    padding: 12px;
+    background-color: green;
+    color: #ffffff;
+    border: 2px solid #8a0303;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .main-btn1:hover {
+    background-color: #2b2b2b;
+  }
+
+  .game-list1 {
+    display: none;
+    flex-direction: column;
+    background-color: #111111;
+    border: 1px solid #333;
+    border-top: none;
+  }
+
+  .game-btn1 {
+    display: block;
+    padding: 10px 15px;
+    border-bottom: 1px solid #222;
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .game-btn1:hover {
+    background-color: #8a0303;
+    color: #ffffff;
+  }
+</style>
+
+<div class="menu-container1">
+  <!-- Main Button -->
+  <button id="redBtn" class="main-btn1">
+    <span>Red Ball 4</span>
+    <span id="redArrow">▼</span>
+  </button>
+
+  <!-- Dropdown list of 3 games -->
+  <div id="redGames" class="game-list1">
+    <a class="game-btn1" href="./rb/red-ball-4-vol-1.html">Red Ball 4 Vol 1</a>
+    <a class="game-btn1" href="./rb/red-ball-4-vol-2.html">Red Ball 4 Vol 2</a>
+    <a class="game-btn1" href="./rb/red-ball-4-vol-3.html">Red Ball 4 Vol 3</a>
+  </div>
+</div>
+
+<script>
+  const redBtn = document.getElementById('redBtn');
+  const redGames = document.getElementById('redGames');
+  const redArrow = document.getElementById('redArrow');
+
+  // Toggle the menu open and closed
+  redBtn.addEventListener('click', () => {
+    const isOpen = redGames.style.display === 'flex';
+    redGames.style.display = isOpen ? 'none' : 'flex';
+    redArrow.textContent = isOpen ? '▼' : '▲';
+  });
+</script>
     </body>
 </html>
