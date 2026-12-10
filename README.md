@@ -4,7 +4,7 @@ This site is a Fake BS site to hide games to play games unblocked to your school
 # Games I am adding
 ## these are suggestions and I did not choose these Games to add
 
-* = priority
+  \* = priority
 
 - Smash Karts*
   
