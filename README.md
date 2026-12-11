@@ -8,14 +8,12 @@ This site is a Fake BS site to hide games to play games unblocked to your school
 
 - Smash Karts*
   
-- Tasty Planet
+- Tasty Planet*
 
 - error143
   
 - cold front
 
 - deadplate
-
-- Red ball*
 
 - Henry Stickman*
