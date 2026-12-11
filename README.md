@@ -21,3 +21,27 @@ This site is a Fake BS site to hide games to play games unblocked to your school
 - Extreme Car driving simulator
 
 - 
+
+# Games we have
+
+We have
+
+- fnaf (all 5)
+- drive mad
+- 3 volumes of redball
+- tag
+- basket random
+- soccer random
+- baldish basics
+- forging horizon
+- drive mad
+- 2 sites for unblocked proxys
+- slow raods
+- Google dino
+- granny and granny 2
+- Geometry dash
+- subway surfers
+- drift boss
+- learn to fly
+- paper.io
+- fnf
