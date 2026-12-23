@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mineillion</title>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css" media="screen" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      height: 100vh; /* Fills 100% of the browser window height */
+      width: 100vw;  /* Fills 100% of the browser window width */
+      overflow: hidden; /* Prevents unwanted scrollbars */
+      background-color: #000; /* Optional: blends nicely around edges */
+    }
+
+    #playframe {
+      flex: 1; /* Automatically takes up all remaining space above the button */
+      width: 100%;
+      border: none;
+    }
+
+    .controls {
+      padding: 8px;
+      text-align: center;
+      background-color: #1a1a1a;
+    }
+
+    button {
+      padding: 6px 14px;
+      cursor: pointer;
+    }
+
+    p.inset {
+      border-style: inset;
+    }
+  </style>
+</head>
+<body>
+
+  <iframe id="playframe" src="autorush.codeblub.workers.dev" allowfullscreen></iframe>
+
+  <div class="controls">
+    <button onclick="makeFullscreen()">Go Fullscreen</button>
+  </div>
+
+  <script>
+    function makeFullscreen() {
+      var iframe = document.getElementById("playframe");
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      } else if (iframe.webkitRequestFullscreen) { /* Safari */
+        iframe.webkitRequestFullscreen();
+      } else if (iframe.msRequestFullscreen) { /* IE11 */
+        iframe.msRequestFullscreen();
+      }
+    }
+  </script>
+
+</body>
+</html>
